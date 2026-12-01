@@ -1,0 +1,9 @@
+services:
+  tokenizer:
+    build:
+      context: .
+    image: tokenizer
+    container_name: tokenizer
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3006:80"
